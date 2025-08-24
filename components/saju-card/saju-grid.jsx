@@ -7,7 +7,7 @@ import {
   tenStars_2,
   twelveGodStars,
   twelveHouses,
-} from "../../pages/dummy-data";
+} from "../../data/dummy-data";
 import SajuColorBlock from "./saju-color-block";
 
 export default function SajuGrid() {
