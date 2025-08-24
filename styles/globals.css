@@ -1,0 +1,21 @@
+@import "tailwindcss";
+
+@theme {
+  --color-text-100: #424242;
+
+  --color-border-100: #1b2f49;
+  --color-border-200: #2b557e;
+  --color-border-300: #8a8a8a;
+  --color-border-400: #000000;
+
+  --color-block-gray: #2f2f2f;
+  --color-block-red: #c23030;
+  --color-block-green: #18868c;
+  --color-block-white: #f9f9f9;
+
+  --text-2xs: 0.625rem; /* 10px */
+  --text-3xs: 0.5rem; /* 8px */
+
+  --breakpoint-xs-1: 22rem;
+  --breakpoint-xs-2: 26rem;
+}
